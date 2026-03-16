@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surya Hospitals</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f9ff;
+}
+
+header{
+background:#0077b6;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#023e8a;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+padding:60px;
+text-align:center;
+background:#caf0f8;
+}
+
+section{
+padding:40px;
+}
+
+.services{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+flex:1;
+min-width:200px;
+}
+
+footer{
+background:#03045e;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+button{
+background:#0077b6;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Surya Hospitals</h1>
+<p>24/7 Healthcare Services</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>Your Health, Our Priority</h2>
+<p>Providing quality healthcare with experienced doctors and supportive staff.</p>
+<button onclick="alert('Call: 9882101108')">Call Hospital</button>
+</div>
+
+<section id="about">
+<h2>About Us</h2>
+<p>
+Surya Hospitals is a trusted healthcare center located in Muktheswaram,
+Ainavilli, Andhra Pradesh. The hospital offers 24/7 medical services,
+modern facilities, and compassionate patient care.
+</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Emergency Care</h3>
+<p>24-hour emergency medical support.</p>
+</div>
+
+<div class="card">
+<h3>General Medicine</h3>
+<p>Diagnosis and treatment for common illnesses.</p>
+</div>
+
+<div class="card">
+<h3>Diagnostics</h3>
+<p>Lab tests and health checkups.</p>
+</div>
+
+<div class="card">
+<h3>Patient Care</h3>
+<p>Friendly staff and healthy environment.</p>
+</div>
+
+</div>
+</section>
+
+<section id="reviews">
+<h2>Patient Reviews</h2>
+
+<p>⭐ 4.9 Rating (52 Reviews)</p>
+
+<ul>
+<li>"Extraordinary hospitality and supportive staff."</li>
+<li>"Good treatment and excellent service."</li>
+<li>"Healthy environment and professional doctors."</li>
+</ul>
+
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+
+<p><b>Phone:</b> 9882101108</p>
+
+<p><b>Address:</b><br>
+Main Road, Mummidivaram - Mukteswaram Rd,<br>
+Muktheswaram, Ainavilli,<br>
+Andhra Pradesh 533211
+</p>
+
+</section>
+
+<footer>
+<p>© 2026 Surya Hospitals | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
